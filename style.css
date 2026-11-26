@@ -1,0 +1,14 @@
+:root{--bg:#f7f6f1;--card:#fff;--ink:#16163a;--mut:#5d5d7a;--line:#e3e2d8;--br:#2a2fd6;--sun:#ffc93c}
+@media(prefers-color-scheme:dark){:root{--bg:#10102a;--card:#1a1a3c;--ink:#f1f0ff;--mut:#a3a3c4;--line:#2d2d58;--br:#8b90ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;max-width:1180px;margin:auto}
+.logo{font:800 26px Georgia,serif;color:var(--br);text-decoration:none}nav a{margin-left:16px;color:var(--ink);font-weight:600}
+.awning{height:28px;background:repeating-linear-gradient(90deg,var(--br) 0 46px,var(--sun) 46px 92px);border-radius:0 0 16px 16px}
+main{max-width:1180px;margin:auto;padding:20px}h1{font:800 clamp(28px,5vw,48px)/1.1 Georgia,serif}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}input,select,button{font:inherit;padding:9px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button,.btn{background:var(--br);color:#fff;border-color:var(--br);font-weight:700;cursor:pointer;text-decoration:none;display:inline-block;padding:10px 18px;border-radius:10px}button[disabled]{opacity:.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pic{height:120px;display:grid;place-items:center;font-size:60px;background:var(--line)}.info{padding:14px;display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.note{color:var(--mut);font-size:14px;margin:0}table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left}
+.qty{width:80px}.total{font-size:20px;font-weight:700}.err{color:#c0392b;font-weight:600}.stack{display:flex;flex-direction:column;gap:12px;max-width:440px}label{display:flex;flex-direction:column;gap:4px;font-weight:600}
+footer{text-align:center;color:var(--mut);padding:30px}:focus-visible{outline:3px solid var(--sun)}
